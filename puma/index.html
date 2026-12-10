@@ -183,7 +183,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© 2026 PUMA. Šolski projekt.</span>
+      <span id="avtor">© 2026 PUMA. Šolski projekt.</span>
       <span>Instagram • TikTok • YouTube</span>
     </div>
   </footer>
@@ -1268,6 +1268,17 @@
         ctx.fill(); 
         ctx.stroke();
     </script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+  document.getElementById('avtor').addEventListener('click', () => {
+    Swal.fire({
+      title: 'Avtor',
+      text: 'Jan Martelanc',
+      icon: 'info',
+      confirmButtonText: 'V redu'
+    });
+  });
+</script>
 </body>
 
 </html>
