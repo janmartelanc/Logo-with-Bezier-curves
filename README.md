@@ -1,4 +1,4 @@
-# Projektna naloga 2 – HTML5 (PUMA logotip)
+# Projektna naloga 2 (PUMA logotip)
 
 Projektna naloga prikazuje primerjavo in izris logotipa podjetja **PUMA** na spletni strani na tri različne načine: kot rastrsko sliko (PNG), vektorsko sliko (SVG) ter programsko izrisano grafiko na platnu (HTML5 Canvas).
 
